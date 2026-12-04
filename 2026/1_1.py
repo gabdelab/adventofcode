@@ -2,7 +2,7 @@ from collections import defaultdict
 
 filename = "data/1.txt"
 
-with open(filename, 'rb') as file:
+with open(filename, 'r') as file:
 	content = file.readlines()
 
 out = defaultdict(int)
